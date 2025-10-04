@@ -161,7 +161,6 @@
         u0
     )
 )
-
 ;; Receive and split payment
 (define-public (receive-payment)
     (let
