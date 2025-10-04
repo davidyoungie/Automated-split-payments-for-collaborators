@@ -140,7 +140,6 @@
         )
     )
 )
-
 ;; Core Payment Functions
 
 ;; Distribute a payment among all active collaborators
