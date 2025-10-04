@@ -106,7 +106,6 @@
         )
     )
 )
-
 ;; Deactivate a collaborator
 (define-public (deactivate-collaborator (collaborator principal))
     (begin
