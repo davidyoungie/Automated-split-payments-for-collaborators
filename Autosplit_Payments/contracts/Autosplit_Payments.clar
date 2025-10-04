@@ -58,7 +58,6 @@
 (define-read-only (get-collaborator-info (user principal))
     (map-get? collaborators user)
 )
-
 ;; Get pending balance for a collaborator
 (define-read-only (get-pending-balance (user principal))
     (default-to u0 (map-get? pending-balances user))
