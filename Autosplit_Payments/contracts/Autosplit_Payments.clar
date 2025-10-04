@@ -62,7 +62,6 @@
 (define-read-only (get-pending-balance (user principal))
     (default-to u0 (map-get? pending-balances user))
 )
-
 ;; Get payment history by ID
 (define-read-only (get-payment-info (payment-id uint))
     (map-get? payment-history payment-id)
