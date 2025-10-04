@@ -36,7 +36,6 @@
         sender: principal
     }
 )
-
 ;; Track pending withdrawals for each collaborator
 (define-map pending-balances principal uint)
 
