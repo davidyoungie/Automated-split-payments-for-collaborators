@@ -123,7 +123,6 @@
         )
     )
 )
-
 ;; Reactivate a collaborator
 (define-public (reactivate-collaborator (collaborator principal))
     (begin
