@@ -233,7 +233,6 @@
         (ok (fold distribute-to-collaborator collaborators-list amount))
     )
 )
-
 ;; Emergency withdrawal by owner
 (define-public (emergency-withdraw (amount uint) (recipient principal))
     (begin
