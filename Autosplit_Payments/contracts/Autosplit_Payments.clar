@@ -92,7 +92,6 @@
         (ok true)
     )
 )
-
 ;; Update collaborator's share percentage
 (define-public (update-collaborator-share (collaborator principal) (new-percentage uint))
     (begin
